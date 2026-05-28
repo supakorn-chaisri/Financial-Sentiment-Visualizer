@@ -1,0 +1,5 @@
+.env
+.git
+db/migrations/*.down.sql
+tmp/
+*.exe
